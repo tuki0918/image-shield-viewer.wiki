@@ -1,4 +1,4 @@
-### Input multiple images
+### Input sample images
 
 blockSize: `10`
 
